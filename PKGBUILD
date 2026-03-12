@@ -6,9 +6,9 @@
 # Contributor: Miko <mikoxyzzz@gmail.com>
 # Contributor: Cheru Berhanu <aur attt cheru doot dev>
 
-pkgname=prismlauncher-git
-_pkgname=${pkgname%-git}
-pkgver=11.0.0.pre2.r2.g194b72f18
+pkgname=prismlauncher-custom-git
+_pkgname=${pkgname%-custom-git}
+pkgver=11.0.0.r168.gc44ede38c
 pkgrel=1
 pkgdesc='Minecraft launcher with ability to manage multiple instances'
 arch=(i686 x86_64 aarch64)
@@ -52,7 +52,7 @@ optdepends=(
   'gamemode: to optimize gameplay'
 )
 source=(
-  'git+https://github.com/PrismLauncher/PrismLauncher.git'
+  'git+https://github.com/ccatdev/PrismLauncher'
   'git+https://github.com/PrismLauncher/libnbtplusplus.git'
   {lionshead,batch,mdi}.license
 )
